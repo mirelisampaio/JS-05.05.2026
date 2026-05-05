@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <script>
+
+let peso = Number(prompt("Digite o peso: "));
+let al = Number(prompt("Digite a altura: "));
+let IMC =  peso / (al*al);
+
+if ( IMC < 18.5 ){
+    alert("Abaixo do peso");
+} if ( IMC >= 18.5 && IMC <= 29.9 ) {
+    alert("Normal");
+} if ( IMC >= 25 && IMC ) {
+    alert("Sobrepeso");
+}else{
+    alert("Obeso");
+}
+
+    </script>
+</body>
+</html>

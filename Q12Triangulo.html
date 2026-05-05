@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <script>
+
+let a = parseFloat(prompt("Digite o lado A: "));
+let b = parseFloat(prompt("Digite o lado B: "));
+let c = parseFloat(prompt("Digite o lado C: "));
+
+if (a === b && b === c) {
+    alert("Tipo do triângulo: Equilátero");
+} else if (b === a && b === c && c === a) {
+    alert("Tipo do triângulo: Escaleno");
+} else {
+    alert("Não forma um triângulo");
+
+}
+    
+    </script>
+</body>
+</html>
